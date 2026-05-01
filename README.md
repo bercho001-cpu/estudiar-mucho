@@ -18,9 +18,9 @@ Estudiar Mucho es una herramienta de estudio impulsada por IA que convierte auto
 
 ## 🚀 Demo
 
-**Live Preview**: [URL_AQUI]
+**Live Preview**: [Desplegar en Vercel](https://vercel.com/new/clone?repository-url=https://github.com/bercho001-cpu/estudiar-mucho)
 
-**Repositorio**: [URL_REPOSITORIO_AQUI]
+**Repositorio**: https://github.com/bercho001-cpu/estudiar-mucho
 
 ## 🛠️ Tecnologías
 
@@ -36,7 +36,7 @@ Estudiar Mucho es una herramienta de estudio impulsada por IA que convierte auto
 
 ```bash
 # Clonar el repositorio
-git clone [URL_REPOSITORIO]
+git clone https://github.com/bercho001-cpu/estudiar-mucho.git
 cd estudiar-mucho
 
 # Instalar dependencias
