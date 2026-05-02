@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "FlashStudy - Genera Flashcards desde Documentos",
+  title: "Estudiar-Mucho - Genera Flashcards desde Documentos",
   description: "Sube tus documentos PDF, PowerPoint o Word y deja que la IA cree tarjetas de estudio para vos.",
 };
 

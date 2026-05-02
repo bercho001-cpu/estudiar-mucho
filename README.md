@@ -18,7 +18,7 @@ Estudiar Mucho es una herramienta de estudio impulsada por IA que convierte auto
 
 ## 🚀 Demo
 
-**Live Preview**: [Desplegar en Vercel](https://vercel.com/new/clone?repository-url=https://github.com/bercho001-cpu/estudiar-mucho)
+**Live Preview**: https://estudiar-mucho.vercel.app/
 
 **Repositorio**: https://github.com/bercho001-cpu/estudiar-mucho
 

@@ -36,7 +36,7 @@ export default function Navbar() {
             href="/"
             className="text-xl font-bold text-zinc-900 dark:text-zinc-50"
           >
-            FlashStudy
+            Estudiar-Mucho
           </Link>
 
           <div className="flex items-center gap-4">

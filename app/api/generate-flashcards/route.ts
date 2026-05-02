@@ -56,7 +56,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Generate flashcards using Vertex AI
+    // Generate flashcards using Google AI Studio
     let flashcards;
     try {
       flashcards = await generateFlashcards(textContent, customPrompt || "");
@@ -65,7 +65,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json(
         {
           error:
-            "Failed to generate flashcards. Please check your Vertex AI configuration.",
+            "Failed to generate flashcards. Please check your Google AI Studio configuration.",
         },
         { status: 500 }
       );

@@ -71,7 +71,7 @@ export default function SignupPage() {
             href="/"
             className="text-2xl font-bold text-zinc-900 dark:text-zinc-50"
           >
-            FlashStudy
+            Estudiar-Mucho
           </Link>
           <h2 className="mt-6 text-3xl font-bold text-zinc-900 dark:text-zinc-50">
             Crear cuenta
